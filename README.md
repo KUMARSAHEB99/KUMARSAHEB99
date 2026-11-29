@@ -13,7 +13,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KUMARSAHEB99&label=Profile%20Views&color=00ff9c&style=flat-square&labelColor=0d1117" alt="views" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-00ff9c?style=flat-square&labelColor=0d1117" alt="status" />
-  <img src="https://img.shields.io/badge/Location-Delhi%2C%20India-00d4ff?style=flat-square&labelColor=0d1117" alt="location" />
 </p>
 
 ---
