@@ -1,73 +1,100 @@
+<!-- Replace every YOUR_USERNAME, YOUR_LINKEDIN, YOUR_EMAIL, etc. before committing -->
+
 <p align="center">
-  <img src="assets/banner.svg" alt="Kumar Saheb — Software Developer | Building Scalable Solutions" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff9c,100:00d4ff&height=200&section=header&text=Kumar&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Cloud&descAlignY=58&descSize=18" alt="header" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kumarsaheb123/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:kumarsaheb9903@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kumar" /></a>
-  <!-- Replace # with your portfolio URL when it is ready. -->
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-Coming_soon-8B5CF6?style=for-the-badge" alt="Portfolio coming soon" /></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Backend+Engineer+%7C+Node.js+%C2%B7+AWS+%C2%B7+MongoDB;Building+scalable%2C+event-driven+systems;DSA+%26+System+Design+enthusiast;Open+to+SDE+opportunities" alt="Typing SVG" />
+  </a>
 </p>
 
-### 👋 Hey, I'm Kumar Saheb!
-
-I build backends that keep things moving, interfaces that make them usable, and AI-powered features that connect the dots.
-
-- 🎓 B.Tech in Information Technology at **Delhi Technological University**, Class of 2027.
-- ⚙️ My kind of problem: APIs, asynchronous jobs, real-time systems, and making services more reliable.
-- 🧠 I also work with RAG, embeddings, and LLM-powered applications.
-- 📌 Explore my pinned repositories below for the things I've been building.
-
-```js
-const kumar = {
-  code: ["Java", "JavaScript", "TypeScript", "Python"],
-  build: ["Backend services", "Full-stack apps", "AI-powered features"],
-  approach: "Build it. Debug it. Make it better.",
-};
-```
-
-### 🕹️ Experience unlocked
-
-#### Futwork · Backend Engineering Intern — Returning Intern
-**June 2026 – July 2026**
-
-- Built **5+ event-driven backend services** with AWS Lambda, Amazon SQS, BullMQ, Redis, and dead-letter queues to improve job reliability.
-- Automated WhatsApp template notifications through Slack webhooks and co-developed a drag-and-drop workflow builder.
-- Resolved **10+ production issues**, including crashes, queue bottlenecks, and performance problems; contributed to the initial OpenID Connect authentication architecture.
-
-#### BharatFare · Full Stack Intern
-**December 2025 – February 2026**
-
-- Developed **15+ RESTful APIs and full-stack features** with React, Tailwind CSS, Node.js, and Express.
-- Collaborated with the UI/UX team on **10+ responsive interfaces** and resolved **25+ frontend and backend bugs**.
-- Contributed to **20+ production-ready features and enhancements** in an eight-member Agile team.
-
-### 🧰 My developer inventory
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,js,ts,python,cpp&perline=8" alt="Java, JavaScript, TypeScript, Python, C++" />
-
-**Frontend & backend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi&perline=8" alt="React, Next.js, Tailwind CSS, Node.js, Express, FastAPI" />
-
-**Databases, cloud & tools**
-
-<img src="https://skillicons.dev/icons?i=mongodb,redis,postgres,aws,docker,git,github,postman&perline=8" alt="MongoDB, Redis, PostgreSQL, AWS, Docker, Git, GitHub, Postman" />
-
-**Also in the toolkit:** Socket.io · BullMQ · AWS Lambda · Amazon SQS · LangChain · Hugging Face · FAISS · SentenceTransformers · Streamlit
-
-### 🐍 Side quest: feed the snake
-
-Every contribution is another snack.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake.svg" />
-  <img alt="An animated snake eating squares from Kumar Saheb's GitHub contribution graph" src="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake.svg" width="100%" />
-</picture>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00ff9c&style=flat-square&labelColor=0d1117" alt="views" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-00ff9c?style=flat-square&labelColor=0d1117" alt="status" />
+  <img src="https://img.shields.io/badge/Location-Delhi%2C%20India-00d4ff?style=flat-square&labelColor=0d1117" alt="location" />
+</p>
 
 ---
 
-<p align="center"><b>Have an interesting problem? Let's build something that solves it.</b></p>
+## `> whoami`
+
+```bash
+$ cat about.txt
+```
+
+👋 Hi, I'm **Kumar**, a B.Tech Information Technology student at **Delhi Technological University (DTU)**.
+
+- 🏢 Backend Engineering Intern at **Futwork**, building production systems for enterprise clients
+- ⚙️ I work with **Node.js, Express, MongoDB** and **AWS** (Lambda, SQS, DynamoDB, EventBridge)
+- 🧠 Deeply interested in **Data Structures & Algorithms** and **System Design**
+- 🔐 Published research interest in cybersecurity (IDS frameworks)
+- 📫 Reach me at **YOUR_EMAIL**
+
+---
+
+## `> ls ./tech-stack`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts&theme=dark" alt="languages" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs&theme=dark" alt="frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,dynamodb&theme=dark" alt="databases" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux&theme=dark" alt="tools" />
+</p>
+
+| Category | Technologies |
+|---|---|
+| **Languages** | Java, Python, JavaScript, TypeScript |
+| **Backend** | Node.js, Express |
+| **Frontend** | React, Next.js |
+| **Databases** | MongoDB, PostgreSQL, Redis, DynamoDB |
+| **Cloud / Infra** | AWS Lambda, SQS (DLQ), EventBridge, DynamoDB |
+
+---
+
+## `> cat experience.log`
+
+### 💼 YOUR_ROLE, BharatFare
+*YOUR_MODE (Remote/On-site) · YOUR_DATES*
+
+- YOUR_BULLET_1 (what you built or owned)
+- YOUR_BULLET_2 (tech used, e.g. Node.js, MongoDB, AWS)
+- YOUR_BULLET_3 (impact or result)
+
+### 🚀 Backend Engineering Intern, Futwork (Wynaut Webventures Pvt. Ltd.)
+*Remote · 2025 and Summer 2026 (invited back for a second internship)*
+
+- Developed and maintained production **Node.js / Express / MongoDB** backend services
+- Worked on **AWS serverless infrastructure**: Lambda, SQS, Dead Letter Queues, DynamoDB, EventBridge
+- Contributed to **workflow automation platforms** used by enterprise clients
+
+---
+
+## `> ./snake --eat-commits 🐍`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+---
+
+## `> ./contact.sh`
+
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d4ff" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c" alt="Email" /></a>
+  <a href="https://leetcode.com/YOUR_LEETCODE"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=00ff9c" alt="LeetCode" /></a>
+  <a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00d4ff" alt="Portfolio" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:00ff9c,100:0d1117&height=100&section=footer" alt="footer" />
+</p>
