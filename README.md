@@ -1,17 +1,17 @@
-<!-- Replace every YOUR_USERNAME, YOUR_LINKEDIN, YOUR_EMAIL, etc. before committing -->
+<!-- Replace every KUMARSAHEB99, kumarsaheb123, kumarsaheb9903@gmail.com, etc. before committing -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff9c,100:00d4ff&height=200&section=header&text=Kumar&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Cloud&descAlignY=58&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff9c,100:00d4ff&height=200&section=header&text=Kumar%20Saheb&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Building%20Scalable%20Solutions&descAlignY=58&descSize=18" alt="header" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Backend+Engineer+%7C+Node.js+%C2%B7+AWS+%C2%B7+MongoDB;Building+scalable%2C+event-driven+systems;DSA+%26+System+Design+enthusiast;Open+to+SDE+opportunities" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Software+Developer+%7C+Building+Scalable+Solutions;Building+scalable%2C+event-driven+systems;DSA+%26+System+Design+enthusiast;Open+to+SDE+opportunities" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00ff9c&style=flat-square&labelColor=0d1117" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=KUMARSAHEB99&label=Profile%20Views&color=00ff9c&style=flat-square&labelColor=0d1117" alt="views" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-00ff9c?style=flat-square&labelColor=0d1117" alt="status" />
   <img src="https://img.shields.io/badge/Location-Delhi%2C%20India-00d4ff?style=flat-square&labelColor=0d1117" alt="location" />
 </p>
@@ -24,13 +24,13 @@
 $ cat about.txt
 ```
 
-👋 Hi, I'm **Kumar**, a B.Tech Information Technology student at **Delhi Technological University (DTU)**.
+👋 Hi, I'm **Kumar Saheb**, a B.Tech Information Technology student at **Delhi Technological University (DTU)**.
 
 - 🏢 Backend Engineering Intern at **Futwork**, building production systems for enterprise clients
 - ⚙️ I work with **Node.js, Express, MongoDB** and **AWS** (Lambda, SQS, DynamoDB, EventBridge)
 - 🧠 Deeply interested in **Data Structures & Algorithms** and **System Design**
 - 🔐 Published research interest in cybersecurity (IDS frameworks)
-- 📫 Reach me at **YOUR_EMAIL**
+- 📫 Reach me at **kumarsaheb9903@gmail.com**
 
 ---
 
@@ -58,19 +58,22 @@ $ cat about.txt
 
 ## `> cat experience.log`
 
-### 💼 YOUR_ROLE, BharatFare
-*YOUR_MODE (Remote/On-site) · YOUR_DATES*
-
-- YOUR_BULLET_1 (what you built or owned)
-- YOUR_BULLET_2 (tech used, e.g. Node.js, MongoDB, AWS)
-- YOUR_BULLET_3 (impact or result)
-
 ### 🚀 Backend Engineering Intern, Futwork (Wynaut Webventures Pvt. Ltd.)
-*Remote · 2025 and Summer 2026 (invited back for a second internship)*
+*Remote · Returning Intern · June 2026 – July 2026 (first internship: 2025)*
 
-- Developed and maintained production **Node.js / Express / MongoDB** backend services
-- Worked on **AWS serverless infrastructure**: Lambda, SQS, Dead Letter Queues, DynamoDB, EventBridge
-- Contributed to **workflow automation platforms** used by enterprise clients
+- Engineered **5+ event-driven backend services** using **AWS Lambda, Amazon SQS, BullMQ, Redis and Dead Letter Queues (DLQs)**, improving async job reliability and reducing failed job retries
+- Automated **Meta WhatsApp template quality and status notifications** via Slack webhook workflows, eliminating manual monitoring and cutting alert response time
+- Co-developed a **drag-and-drop workflow builder** that replaced JSON-based workflow configuration, reducing creation effort for non-technical users
+- Diagnosed and resolved **10+ production issues** (server crashes, queue and performance bottlenecks), improving backend stability and reducing recurring incidents
+- Contributed to the initial **OpenID Connect (OIDC)** authentication architecture, enabling secure integration with multiple identity providers
+
+### 💼 Full Stack Intern, BharatFare
+*December 2025 – February 2026*
+
+- Developed **15+ RESTful APIs** and full-stack features using **React.js, Tailwind CSS, Node.js and Express.js**, accelerating feature delivery across the platform
+- Built **10+ responsive interfaces** with the UI/UX team, improving cross-device compatibility and reducing UI inconsistencies
+- Resolved **25+ frontend and backend bugs** while optimizing performance, reducing average API response time
+- Worked in an **8-member Agile team** on 2-week sprints, delivering **20+ production-ready features** on schedule
 
 ---
 
@@ -78,9 +81,9 @@ $ cat about.txt
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
-    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake-dark.svg" />
   </picture>
 </p>
 
@@ -89,10 +92,8 @@ $ cat about.txt
 ## `> ./contact.sh`
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d4ff" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c" alt="Email" /></a>
-  <a href="https://leetcode.com/YOUR_LEETCODE"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=00ff9c" alt="LeetCode" /></a>
-  <a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00d4ff" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/kumarsaheb123"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d4ff" alt="LinkedIn" /></a>
+  <a href="mailto:kumarsaheb9903@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c" alt="Email" /></a>
 </p>
 
 <p align="center">
