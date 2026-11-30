@@ -13,6 +13,19 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KUMARSAHEB99&label=Profile%20Views&color=00ff9c&style=flat-square&labelColor=0d1117" alt="views" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-00ff9c?style=flat-square&labelColor=0d1117" alt="status" />
+  <img src="https://img.shields.io/badge/Location-Delhi%2C%20India-00d4ff?style=flat-square&labelColor=0d1117" alt="location" />
+</p>
+
+---
+
+## `> ./snake --eat-commits 🐍`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
 ---
@@ -74,22 +87,10 @@ I love **building scalable systems and automation**, from event-driven backends 
 
 ---
 
-## `> ./snake --eat-commits 🐍`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake.svg" />
-    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/KUMARSAHEB99/KUMARSAHEB99/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
----
-
 ## `> ./contact.sh`
 
 <p align="center">
-  <a href="https://linkedin.com/in/kumarsaheb123"><img src="https://cdn.simpleicons.org/linkedin/00d4ff" width="40" height="40" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/kumarsaheb123"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:kumarsaheb9903@gmail.com"><img src="https://cdn.simpleicons.org/gmail/00ff9c" width="40" height="40" alt="Gmail" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
